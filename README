@@ -63,7 +63,7 @@ Cargar el entorno de ROS 2. Reemplazar DISTRIBUCION por la
 versión instalada, siendo jazzy.
 
 ```bash
-source /opt/ros/DISTRIBUCION/setup.bash
+source /opt/ros/jazzy/setup.bash
 ```
 
 Instalar las dependencias y compilar:

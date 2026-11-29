@@ -60,7 +60,7 @@ git clone https://github.com/MaucazCODE/sist_alerta_temp_volcan_grupo1.git
 ```
 
 Cargar el entorno de ROS 2. Reemplazar DISTRIBUCION por la
-versión instalada, por ejemplo humble o jazzy.
+versión instalada, siendo jazzy.
 
 ```bash
 source /opt/ros/DISTRIBUCION/setup.bash
